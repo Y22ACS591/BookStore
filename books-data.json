@@ -1,0 +1,52 @@
+[
+  {
+    "title": "Clean Code",
+    "author": "Robert C. Martin",
+    "price": 500
+  },
+  {
+    "title": "The Pragmatic Programmer",
+    "author": "Andrew Hunt",
+    "price": 650
+  },
+  {
+    "title": "You Don't Know JS",
+    "author": "Kyle Simpson",
+    "price": 450
+  },
+  {
+    "title": "JavaScript: The Good Parts",
+    "author": "Douglas Crockford",
+    "price": 400
+  },
+  {
+    "title": "Eloquent JavaScript",
+    "author": "Marijn Haverbeke",
+    "price": 475
+  },
+  {
+    "title": "Refactoring",
+    "author": "Martin Fowler",
+    "price": 720
+  },
+  {
+    "title": "Design Patterns",
+    "author": "Erich Gamma",
+    "price": 800
+  },
+  {
+    "title": "Introduction to Algorithms",
+    "author": "Thomas H. Cormen",
+    "price": 950
+  },
+  {
+    "title": "Grokking Algorithms",
+    "author": "Aditya Bhargava",
+    "price": 600
+  },
+  {
+    "title": "Cracking the Coding Interview",
+    "author": "Gayle Laakmann McDowell",
+    "price": 850
+  }
+]
